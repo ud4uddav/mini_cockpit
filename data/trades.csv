@@ -1,0 +1,13 @@
+trade_id,client,ticker,side,quantity,price,trade_date
+1,Anna Virtanen,NOKIA,BUY,100,3.80,2026-11-03
+2,Anna Virtanen,NDA-FI,BUY,50,11.20,2026-11-05
+3,Anna Virtanen,NOKIA,SELL,40,4.10,2026-11-20
+4,Mikko Laine,KNEBV,BUY,30,52.30,2026-11-04
+5,Mikko Laine,NDA-FI,BUY,80,11.05,2026-11-06
+5,Mikko Laine,NDA-FI,BUY,80,11.05,2026-11-06
+6,Mikko Laine,nokia,BUY,200,$3.90,2026-11-10
+7,Sofia Berg,SAMPO,BUY,60,9.50,2026-11-02
+8,Sofia Berg,KNEBV,BUY,20,,2026-11-12
+9,Sofia Berg,SAMPO,SELL,10,9.80,2026-11-25
+10,Anna Virtanen,SAMPO,BUY,25,9.60,2026-12-01
+11,Sofia Berg,NDA-FI,BUY,40,11.40,2026-12-03
