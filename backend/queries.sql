@@ -14,3 +14,4 @@ SELECT client,
 FROM trades
 GROUP BY client
 ORDER BY client;
+
