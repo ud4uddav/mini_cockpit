@@ -3,10 +3,16 @@ from contextlib import closing
 
 from fastapi import FastAPI, HTTPException
 from pydantic import BaseModel
+from fastapi.middleware.cors import CORSMiddleware
 
 DB_PATH = "data/cockpit.db"
 
 app = FastAPI(title="Mini Cockpit API")
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=["http://localhost:5173"],
+    allow_methods=["GET"],
+)
 
 
 class Client(BaseModel):
